@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Did You...? - Terms of Use</title>
+    <style>
+      :root {
+        --bg-1: #f7f8fc;
+        --bg-2: #eef3ff;
+        --text: #11243f;
+        --muted: #5a6b84;
+        --card: #ffffff;
+        --line: #d9e2f3;
+        --accent: #1f57c3;
+        --shadow: 0 14px 40px rgba(34, 59, 108, 0.12);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: "Avenir Next", "Manrope", "Segoe UI", "Helvetica Neue", sans-serif;
+        color: var(--text);
+        background: linear-gradient(140deg, var(--bg-1), var(--bg-2));
+        min-height: 100vh;
+      }
+
+      .page {
+        max-width: 980px;
+        margin: 0 auto;
+        padding: 28px 20px 44px;
+      }
+
+      .hero,
+      .card {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        box-shadow: var(--shadow);
+      }
+
+      .hero {
+        padding: 24px;
+      }
+
+      .brand {
+        margin: 0;
+        font-size: 1.6rem;
+      }
+
+      .tagline {
+        margin: 8px 0 16px;
+        color: var(--muted);
+      }
+
+      .nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+
+      .nav a {
+        text-decoration: none;
+        color: var(--accent);
+        border: 1px solid #d2def7;
+        background: #f4f8ff;
+        padding: 8px 14px;
+        border-radius: 999px;
+        transition: all 0.2s ease;
+      }
+
+      .nav a:hover {
+        color: white;
+        border-color: transparent;
+        background: var(--accent);
+      }
+
+      .card {
+        margin-top: 18px;
+        padding: 24px;
+      }
+
+      .section {
+        margin-bottom: 22px;
+      }
+
+      h1,
+      h2,
+      h3 {
+        margin-top: 0;
+        line-height: 1.35;
+      }
+
+      h2 {
+        margin-bottom: 10px;
+        font-size: 1.28rem;
+      }
+
+      p {
+        margin-top: 0;
+        color: var(--muted);
+        line-height: 1.6;
+      }
+
+      ul {
+        padding-left: 18px;
+        margin: 0;
+        color: var(--muted);
+        line-height: 1.6;
+      }
+
+      .footer {
+        margin-top: 18px;
+        text-align: center;
+        color: var(--muted);
+        font-size: 0.9rem;
+      }
+
+      @media (min-width: 760px) {
+        .brand {
+          font-size: 1.85rem;
+        }
+
+        .tagline {
+          font-size: 1.05rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <header class="hero">
+        <h1 class="brand">Did You...? — Terms of Use</h1>
+        <p class="tagline">Korzystając z aplikacji, akceptujesz poniższe zasady.</p>
+        <nav class="nav" aria-label="Nawigacja">
+          <a href="../support/">Support</a>
+          <a href="../privacy/">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+        </nav>
+      </header>
+
+      <section class="card">
+        <section class="section">
+          <h2>Zasady korzystania z aplikacji</h2>
+          <p>Did You...? jest przeznaczona do użytku osobistego. Nie możesz wykorzystywać aplikacji do działań nielegalnych, naruszających prawa innych użytkowników ani do prób obejścia zabezpieczeń.</p>
+        </section>
+
+        <section class="section">
+          <h2>Funkcje Premium i subskrypcje</h2>
+          <ul>
+            <li>Część funkcji może wymagać aktywnej subskrypcji Premium.</li>
+            <li>Zakup subskrypcji realizowany jest przez sklep App Store zgodnie z jego zasadami.</li>
+            <li>Przedłużenie i anulowanie subskrypcji odbywa się w ustawieniach konta Apple ID.</li>
+          </ul>
+        </section>
+
+        <section class="section">
+          <h2>Dostępność funkcji i wymagane uprawnienia</h2>
+          <p>Niektóre funkcje mogą wymagać dodatkowych uprawnień systemowych (np. powiadomień). Brak zgody na nie może ograniczyć działanie aplikacji, ale nie blokuje dostępu do podstawowej funkcjonalności.</p>
+        </section>
+
+        <section class="section">
+          <h2>Brak gwarancji</h2>
+          <p>Aplikacja jest udostępniana „w stanie, w jakim się znajduje”. Nie gwarantujemy, że wszystkie funkcje będą działać bez przerw, awarii urządzenia lub ograniczeń wynikających z usług zewnętrznych.</p>
+        </section>
+
+        <section class="section">
+          <h2>Kontakt</h2>
+          <p>Wszelkie pytania prawne i organizacyjne kieruj na: <a href="mailto:team@didyou.app">team@didyou.app</a>.</p>
+        </section>
+      </section>
+
+      <p class="footer">Last updated: 17 marca 2026</p>
+    </main>
+  </body>
+</html>
